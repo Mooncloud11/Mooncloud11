@@ -2,7 +2,7 @@
 
 Electrical & Electronics Engineering student at **Marmara University** (Istanbul), building at the intersection of **full-stack software, AI/ML, and embedded/control systems**.
 
-Currently working on unmanned underwater systems with **Teknoforce Aqrone** and seeking a **mandatory engineering internship for Summer 2027**.
+Actively seeking a **mandatory engineering internship for Summer 2027**.
 
 ---
 
@@ -10,6 +10,13 @@ Currently working on unmanned underwater systems with **Teknoforce Aqrone** and 
 - **Backend & Full-Stack:** REST APIs, microservice architectures, Dockerized deployments
 - **AI / ML & Automation:** LLM-powered workflows, quantitative analysis, intelligent data pipelines
 - **Embedded & Control:** ESP32/C++, PID control modeling (MATLAB/Simulink), robotics & simulation
+
+### Featured Projects
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| [**transit-core-service**](https://github.com/Mooncloud11/transit-core-service) | AI-powered public transit tracking & ETA prediction microservice platform | `Spring Boot` · `FastAPI` · `Groq AI` · `Docker` |
+| [**bist-ai-screener**](https://github.com/Mooncloud11/bist-ai-screener) | Quantitative & LLM-powered Borsa Istanbul (BIST) equity screener with multi-layer confluence filtering and backtesting | `Python` · `Pandas` · `Groq AI` |
+| [**Drone-PID-Controller**](https://github.com/Mooncloud11/Drone-PID-Controller) | Mathematical modeling, anti-windup PID tuning, and 3D Unity physics validation of drone inertial dynamics | `MATLAB/Simulink` · `Unity` |
 
 ### Tech Stack
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -25,7 +32,7 @@ Currently working on unmanned underwater systems with **Teknoforce Aqrone** and 
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ### Connect
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vahip-kutay-bulut-b0884531a/)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vahip-kutay-bulut/)
 [![Email](https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vkutaybulut@gmail.com)
 
 ---
